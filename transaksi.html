@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Transaksi</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+<body>
+<header>
+<h1>Transaksi Peminjaman Buku</h1>
+</header>
+
+
+<main>
+<form onsubmit="return validasiTransaksi()">
+<input type="text" id="nama" placeholder="Nama Peminjam">
+<input type="number" id="jumlah" placeholder="Jumlah Buku">
+<select id="kategori">
+<option value="">Pilih Kategori</option>
+<option>Pelajaran</option>
+<option>Novel</option>
+<option>Referensi</option>
+</select>
+<button type="submit">Simpan</button>
+</form>
+<a href="daftar-transaksi.html">Daftar Transaksi</a>
+</main>
+</body>
+</html>
